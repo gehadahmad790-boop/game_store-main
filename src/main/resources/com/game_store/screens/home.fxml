@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+
+<BorderPane xmlns="http://javafx.com/javafx" 
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.game_store.screens.HomeController"
+      fx:id="root">
+  <top>
+    <fx:include source="navbar.fxml"/>
+  </top>
+
+  <center>
+    <VBox alignment="CENTER">
+      <StackPane fx:id="contentArea"/>
+      <Label text="Home" styleClass="test-label"/>
+      <Button text="Task"
+                              onAction="#goTask"
+                              style="-fx-font-size:18; -fx-background-color:#1f6feb; -fx-text-fill:white;"/>
+    </VBox>
+  </center>
+</BorderPane>
